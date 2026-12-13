@@ -4,7 +4,7 @@ greenlet==3.5.6
 idna==3.21
 numpy==2.4.6
 pandas==3.1.2
-psycopg==3.3.9
+psycopg==3.3.10
 psycopg-binary==3.3.10
 python-dateutil==4.0.0
 python-dotenv==1.2.4
