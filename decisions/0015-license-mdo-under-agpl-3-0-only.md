@@ -7,9 +7,9 @@
 
 The Macro Data Observatory (MDO) repository has carried the GNU Affero General Public License, version 3, as its `LICENSE` since 2026-08-02, and `pyproject.toml` declares the SPDX identifier `AGPL-3.0-only`. No decision record sets out the reasoning for that choice; decisions 0007 and 0008 refer to the license only in passing.
 
-The choice has become load-bearing. Macro Evidence's contributor-rights system ([governance decision 0009](https://github.com/macro-evidence/governance/blob/main/decisions/0009-adopt-a-harmony-based-contributor-rights-system.md)) licenses each accepted contribution to Macro Evidence and requires that Macro Evidence also license the contribution under the license or licenses the project uses on the Submission Date (Individual Contributor License Agreement §2.4). The license a repository carries is therefore part of what a contributor agrees to, and it should be stated and justified before external contributions are accepted.
+The choice has become load-bearing. Macro Evidence's contributor-rights system ([governance decision 0009](https://macro-evidence.com/governance/decisions/0009-adopt-a-harmony-based-contributor-rights-system)) licenses each accepted contribution to Macro Evidence and requires that Macro Evidence also license the contribution under the license or licenses the project uses on the Submission Date (Individual Contributor License Agreement §2.4). The license a repository carries is therefore part of what a contributor agrees to, and it should be stated and justified before external contributions are accepted.
 
-MDO is the flagship and foundational macro-data platform of Macro Evidence. It acquires, validates, structures, and maintains macroeconomic data, and it provides the shared foundation for Macro Evidence products and interfaces ([Organization & Platform Charter](https://github.com/macro-evidence/governance/blob/main/ORGANIZATION_CHARTER.md) §2). Software of this kind can be run as a service that other people use over a network, not only distributed as copies. Macro Evidence's institutional posture is public-good, open-source stewardship of its public core.
+MDO is the flagship and foundational macro-data platform of Macro Evidence. It acquires, validates, structures, and maintains macroeconomic data, and it provides the shared foundation for Macro Evidence products and interfaces ([Organization & Platform Charter](https://macro-evidence.com/governance/organization-charter) §2). Software of this kind can be run as a service that other people use over a network, not only distributed as copies. Macro Evidence's institutional posture is public-good, open-source stewardship of its public core.
 
 Three license families were considered for the MDO software:
 
@@ -17,7 +17,7 @@ Three license families were considered for the MDO software:
 - **GPL-3.0 without the network clause.** It requires source to be offered when copies are distributed, but a modified version that is only run as a network service is not distributed, so no source obligation arises.
 - **AGPL-3.0.** It adds a network clause (§13): an operator who runs a modified version must offer its remote users the corresponding source. Hosted derivatives therefore remain as open as the original.
 
-This decision concerns the license of the MDO repository. It does not alter the terms under which upstream providers publish the source data that MDO ingests, it does not govern other Macro Evidence repositories, which are licensed under their own documented decisions, and it grants no rights in Macro Evidence's names or visual identity ([Trademarks Policy](https://github.com/macro-evidence/governance/blob/main/TRADEMARKS.md) §2).
+This decision concerns the license of the MDO repository. It does not alter the terms under which upstream providers publish the source data that MDO ingests, it does not govern other Macro Evidence repositories, which are licensed under their own documented decisions, and it grants no rights in Macro Evidence's names or visual identity ([Trademarks Policy](https://macro-evidence.com/trademarks) §2).
 
 ## Decision
 
@@ -30,7 +30,7 @@ The reasons are:
 - Acceptance of the adoption cost. Some organizations restrict or avoid AGPL-licensed software, which can reduce adoption and contribution from them. That cost is accepted in exchange for reciprocity.
 - The declared identifier is `AGPL-3.0-only`. The project does not accept later versions of the license automatically.
 
-The contributor agreement preserves Macro Evidence's ability to license contributions on additional terms ([Contribution Policy](https://github.com/macro-evidence/governance/blob/main/CONTRIBUTION_POLICY.md) §4 and §7). This decision neither describes nor relies on any such arrangement, and it does not narrow rights already granted to the public under AGPL-3.0.
+The contributor agreement preserves Macro Evidence's ability to license contributions on additional terms ([Contribution Policy](https://macro-evidence.com/contribute) §4 and §7). This decision neither describes nor relies on any such arrangement, and it does not narrow rights already granted to the public under AGPL-3.0.
 
 ## Consequences
 

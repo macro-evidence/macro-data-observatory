@@ -164,17 +164,17 @@ python -m pip freeze --exclude-editable > requirements.next.txt
 
 ## Architecture decisions
 
-Repository-specific architectural decisions are recorded in [`decisions/`](decisions/). Material changes should follow the ADR grammar and lifecycle rules in Macro Evidence's [Documentation Standards](https://github.com/macro-evidence/governance/blob/main/DOCUMENTATION_STANDARDS.md).
+Repository-specific architectural decisions are recorded in [`decisions/`](decisions/). Material changes should follow the ADR grammar and lifecycle rules in Macro Evidence's [Documentation Standards](https://macro-evidence.com/governance/documentation-standards).
 
-Cross-repository decisions belong in the [Governance decision log](https://github.com/macro-evidence/governance/tree/main/decisions), as established by [ADR 0008](decisions/0008-adr-placement-per-repository.md).
+Cross-repository decisions belong in the [Governance decision log](https://macro-evidence.com/governance/decisions), as established by [ADR 0008](decisions/0008-adr-placement-per-repository.md).
 
 ## Governance, contribution, and security
 
 MDO is governed by Macro Evidence's public organization-level policies and standards:
 
-- [Governance](https://github.com/macro-evidence/governance/blob/main/GOVERNANCE.md) defines decision-making and repository stewardship.
-- [Documentation Standards](https://github.com/macro-evidence/governance/blob/main/DOCUMENTATION_STANDARDS.md) owns shared documentation and ADR conventions.
-- [Contribution Policy](https://github.com/macro-evidence/governance/blob/main/CONTRIBUTION_POLICY.md) owns organization-wide participation, acceptance, provenance, and contributor-rights requirements.
+- [Governance](https://macro-evidence.com/governance/decision-making) defines decision-making and repository stewardship.
+- [Documentation Standards](https://macro-evidence.com/governance/documentation-standards) owns shared documentation and ADR conventions.
+- [Contribution Policy](https://macro-evidence.com/contribute) owns organization-wide participation, acceptance, provenance, and contributor-rights requirements.
 - The organization [contribution guide](https://github.com/macro-evidence/.github/blob/main/CONTRIBUTING.md) provides the default GitHub contribution process.
 - Security vulnerabilities should follow the organization [Security Policy](https://github.com/macro-evidence/.github/blob/main/SECURITY.md) and private vulnerability-reporting path rather than public issues.
 
@@ -186,4 +186,4 @@ Macro Data Observatory is distributed under the [GNU Affero General Public Licen
 
 Data retrieved from the World Bank, IMF, FRED, or another upstream provider remains subject to the applicable provider terms, licenses, attribution requirements, and source limitations. The MDO project license does not relicense upstream provider data.
 
-Rights in Macro Evidence's name, logos, and visual identity are separate from the project license; see the organization [Trademarks Policy](https://github.com/macro-evidence/governance/blob/main/TRADEMARKS.md).
+Rights in Macro Evidence's name, logos, and visual identity are separate from the project license; see the organization [Trademarks Policy](https://macro-evidence.com/trademarks).
