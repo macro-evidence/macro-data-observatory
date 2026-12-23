@@ -34,9 +34,9 @@ The active persistence model is series-first:
 - FRED pipelines verify registered metadata against the provider's live series metadata before loading observations.
 - Active load paths use transactional full-refresh semantics for the affected series or country-series group.
 
-The earlier flat `indicator_observations` schema was superseded by the series-first model and physically retired after the proving and verification period defined in [ADR 0013](decisions/0013-indicator-observations-removal-timeline.md). The active database model is documented in [ADR 0009](decisions/0009-series-first-dimensional-schema.md), [ADR 0012](decisions/0012-migrate-world-bank-imf-to-series-schema.md), and the current source under [`src/etl/`](src/etl/).
+The earlier flat `indicator_observations` schema was superseded by the series-first model and physically retired after the proving and verification period defined in [decision 0013](decisions/0013-indicator-observations-removal-timeline.md). The active database model is documented in [decision 0009](decisions/0009-series-first-dimensional-schema.md), [decision 0012](decisions/0012-migrate-world-bank-imf-to-series-schema.md), and the current source under [`src/etl/`](src/etl/).
 
-PostgreSQL access is mediated through SQLAlchemy. MDO uses Psycopg 3 as the PostgreSQL driver; see [ADR 0014](decisions/0014-adopt-psycopg-3-postgresql-driver.md).
+PostgreSQL access is mediated through SQLAlchemy. MDO uses Psycopg 3 as the PostgreSQL driver; see [decision 0014](decisions/0014-adopt-psycopg-3-postgresql-driver.md).
 
 ## Repository structure
 
@@ -166,7 +166,7 @@ python -m pip freeze --exclude-editable > requirements.next.txt
 
 Repository-specific architectural decisions are recorded in [`decisions/`](decisions/). Material changes should follow the ADR grammar and lifecycle rules in Macro Evidence's [Documentation Standards](https://macro-evidence.com/governance/documentation-standards).
 
-Cross-repository decisions belong in the [Governance decision log](https://macro-evidence.com/governance/decisions), as established by [ADR 0008](decisions/0008-adr-placement-per-repository.md).
+Cross-repository decisions belong in [Governance decisions](https://macro-evidence.com/governance/decisions), as established by [decision 0008](decisions/0008-adr-placement-per-repository.md).
 
 ## Governance, contribution, and security
 
@@ -175,8 +175,9 @@ MDO is governed by Macro Evidence's public organization-level policies and stand
 - [Governance](https://macro-evidence.com/governance/decision-making) defines decision-making and repository stewardship.
 - [Documentation Standards](https://macro-evidence.com/governance/documentation-standards) owns shared documentation and ADR conventions.
 - [Contribution Policy](https://macro-evidence.com/contribute) owns organization-wide participation, acceptance, provenance, and contributor-rights requirements.
-- The organization [contribution guide](https://github.com/macro-evidence/.github/blob/main/CONTRIBUTING.md) provides the default GitHub contribution process.
-- Security vulnerabilities should follow the organization [Security Policy](https://github.com/macro-evidence/.github/blob/main/SECURITY.md) and private vulnerability-reporting path rather than public issues.
+- The [Code of Conduct](https://macro-evidence.com/code-of-conduct) sets the standards for community spaces, and [Community spaces](https://macro-evidence.com/community-spaces) lists the private report routes.
+- The [Contribution guide](https://macro-evidence.com/contribute/guide) describes how to report a problem or propose a change.
+- Security vulnerabilities should follow the organization [Security Policy](https://macro-evidence.com/security) and private vulnerability-reporting path rather than public issues.
 
 Repository-specific setup, implementation, tests, and ADRs remain owned here rather than being duplicated in governance documents.
 
